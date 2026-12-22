@@ -10262,3 +10262,4 @@ Learning to open source
 - [Mohammad Abubakkar](https://github.com/abbubakkar576) - My first open source contribution
 - [Marcin](https://github.com/mrbrachol) -> no more
 - [Anisha](https://github.com/anishariyaz-dev) - my very first open-source contribution yoo!
+- [Vaishnavi Marihal](https://github.com/Vaishnavi-Marihal)
